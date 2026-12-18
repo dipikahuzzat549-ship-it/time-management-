@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patient Feedback | SPQMS</title>
+  <link rel="stylesheet" href="../../../css/global.css">
+  <link rel="stylesheet" href="../../../css/layout.css">
+  <link rel="stylesheet" href="feedback.css">
+</head>
+<body>
+  <div class="app-shell">
+    
+<aside class="sidebar" aria-label="Patient Navigation">
+  <a href="../../../index.html" class="sidebar-brand">
+    <img src="../../../assets/icons/spqms-logo.svg" alt="SPQMS Logo">
+    <span>SPQMS Patient</span>
+  </a>
+  <div class="sidebar-section">Patient Portal</div>
+  <nav class="sidebar-nav">
+    <a class="sidebar-link" href="../dashboard/dashboard.html">Dashboard</a>
+    <a class="sidebar-link" href="../booking/booking.html">Book Appointment</a>
+    <a class="sidebar-link" href="../token/token.html">Live Token</a>
+    <a class="sidebar-link" href="../payment/payment.html">Payments</a>
+    <a class="sidebar-link" href="../history/history.html">Visit History</a>
+    <a class="sidebar-link" href="../prescriptions/prescriptions.html">Prescriptions</a>
+    <a class="sidebar-link" href="../guides/guides.html">Health Guides</a>
+    <a class="sidebar-link active" href="../feedback/feedback.html">Feedback</a>
+  </nav>
+  <div class="sidebar-section">Quick Access</div>
+  <nav class="sidebar-nav">
+    <a class="sidebar-link" href="../../shared/emergency/emergency.html">Emergency Helpline</a>
+    <a class="sidebar-link" href="../../doctor/dashboard/dashboard.html">Switch to Doctor</a>
+    <a class="sidebar-link" href="../../shared/auth/auth.html">Sign In / Account</a>
+  </nav>
+  <div class="sidebar-footer">
+    <a class="btn btn-secondary btn-sm" href="../../../index.html">Back to Launcher</a>
+  </div>
+</aside>
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="menu-toggle" type="button" aria-label="Toggle Menu">&#9776;</button>
+          <h1 class="topbar-title">Patient Feedback</h1>
+        </div>
+        <div class="flex">
+          <a href="../../shared/emergency/emergency.html" class="btn btn-danger btn-sm">Emergency</a>
+        </div>
+      </header>
+      <main class="content">
+        <div class="demo-banner">Demo Mode: All data is stored locally in your browser using <strong>localStorage</strong> and is not connected to a real hospital backend.</div>
+        
+<div class="grid-2">
+  <div class="card">
+    <h2 class="card-title">Share Your Experience</h2>
+    <form id="fb-form">
+      <div class="form-group">
+        <label class="form-label" for="fb-category">Category</label>
+        <select id="fb-category" class="form-control">
+          <option>Queue System</option><option>Doctor Consultation</option><option>Staff Support</option><option>Facility Cleanliness</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="fb-rating">Rating</label>
+        <select id="fb-rating" class="form-control">
+          <option value="5">5 — Excellent</option><option value="4">4 — Good</option><option value="3">3 — Average</option><option value="2">2 — Needs Improvement</option><option value="1">1 — Poor</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="fb-comment">Comments</label>
+        <textarea id="fb-comment" class="form-control" rows="3" required placeholder="Tell us how we can improve..."></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">Submit Feedback</button>
+    </form>
+  </div>
+  <div class="card">
+    <h2 class="card-title">Recent Feedback</h2>
+    <div id="fb-list"></div>
+  </div>
+</div>
+
+      </main>
+    </div>
+  </div>
+  <script src="../../../js/store.js"></script>
+  <script src="feedback.js"></script>
+</body>
+</html>

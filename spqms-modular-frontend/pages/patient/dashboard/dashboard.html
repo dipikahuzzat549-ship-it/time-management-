@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patient Dashboard | SPQMS</title>
+  <link rel="stylesheet" href="../../../css/global.css">
+  <link rel="stylesheet" href="../../../css/layout.css">
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <div class="app-shell">
+    
+<aside class="sidebar" aria-label="Patient Navigation">
+  <a href="../../../index.html" class="sidebar-brand">
+    <img src="../../../assets/icons/spqms-logo.svg" alt="SPQMS Logo">
+    <span>SPQMS Patient</span>
+  </a>
+  <div class="sidebar-section">Patient Portal</div>
+  <nav class="sidebar-nav">
+    <a class="sidebar-link active" href="../dashboard/dashboard.html">Dashboard</a>
+    <a class="sidebar-link" href="../booking/booking.html">Book Appointment</a>
+    <a class="sidebar-link" href="../token/token.html">Live Token</a>
+    <a class="sidebar-link" href="../payment/payment.html">Payments</a>
+    <a class="sidebar-link" href="../history/history.html">Visit History</a>
+    <a class="sidebar-link" href="../prescriptions/prescriptions.html">Prescriptions</a>
+    <a class="sidebar-link" href="../guides/guides.html">Health Guides</a>
+    <a class="sidebar-link" href="../feedback/feedback.html">Feedback</a>
+  </nav>
+  <div class="sidebar-section">Quick Access</div>
+  <nav class="sidebar-nav">
+    <a class="sidebar-link" href="../../shared/emergency/emergency.html">Emergency Helpline</a>
+    <a class="sidebar-link" href="../../doctor/dashboard/dashboard.html">Switch to Doctor</a>
+    <a class="sidebar-link" href="../../shared/auth/auth.html">Sign In / Account</a>
+  </nav>
+  <div class="sidebar-footer">
+    <a class="btn btn-secondary btn-sm" href="../../../index.html">Back to Launcher</a>
+  </div>
+</aside>
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="menu-toggle" type="button" aria-label="Toggle Menu">&#9776;</button>
+          <h1 class="topbar-title">Patient Dashboard</h1>
+        </div>
+        <div class="flex">
+          <a href="../../shared/emergency/emergency.html" class="btn btn-danger btn-sm">Emergency</a>
+        </div>
+      </header>
+      <main class="content">
+        <div class="demo-banner">Demo Mode: All data is stored locally in your browser using <strong>localStorage</strong> and is not connected to a real hospital backend.</div>
+        
+<div class="grid-4 mb-2">
+  <div class="card stat-card"><div class="stat-label">Active Token</div><div class="stat-value" id="stat-active-token">-</div><div class="stat-sub">Current queue ticket</div></div>
+  <div class="card stat-card"><div class="stat-label">Patients Waiting</div><div class="stat-value" id="stat-waiting-count">0</div><div class="stat-sub">Across OPD rooms</div></div>
+  <div class="card stat-card"><div class="stat-label">Estimated Wait</div><div class="stat-value" id="stat-est-wait">0 min</div><div class="stat-sub">Approx. 15 min / patient</div></div>
+  <div class="card stat-card"><div class="stat-label">Prescriptions</div><div class="stat-value" id="stat-rx-count">0</div><div class="stat-sub">Stored in demo</div></div>
+</div>
+<div class="card mb-2">
+  <h2 class="card-title">Quick Actions</h2>
+  <div class="quick-grid">
+    <a href="../booking/booking.html" class="btn btn-primary">Book Appointment</a>
+    <a href="../token/token.html" class="btn btn-secondary">Track Live Token</a>
+    <a href="../payment/payment.html" class="btn btn-secondary">Pay OPD Fee</a>
+    <a href="../prescriptions/prescriptions.html" class="btn btn-secondary">View Prescriptions</a>
+  </div>
+</div>
+<div class="card">
+  <div class="flex-between mb-2">
+    <h2 class="card-title" style="margin:0;">Current Queue Snapshot</h2>
+    <a href="../token/token.html" class="btn btn-secondary btn-sm">Open Live Token</a>
+  </div>
+  <div class="table-wrap">
+    <table class="table">
+      <thead><tr><th>Token</th><th>Department</th><th>Slot</th><th>Status</th></tr></thead>
+      <tbody id="upcoming-tbody"></tbody>
+    </table>
+  </div>
+</div>
+
+      </main>
+    </div>
+  </div>
+  <script src="../../../js/store.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>

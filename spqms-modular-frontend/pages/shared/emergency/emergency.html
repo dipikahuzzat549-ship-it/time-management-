@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emergency Helpline | SPQMS</title>
+  <link rel="stylesheet" href="../../../css/global.css">
+  <link rel="stylesheet" href="../../../css/layout.css">
+  <link rel="stylesheet" href="emergency.css">
+</head>
+<body>
+  <div class="content">
+    <div class="flex-between mb-2">
+      <a href="../../../index.html" class="btn btn-secondary btn-sm">&larr; Back to Launcher</a>
+      <div class="flex">
+        <a href="../../patient/dashboard/dashboard.html" class="btn btn-secondary btn-sm">Patient Portal</a>
+        <a href="../../doctor/dashboard/dashboard.html" class="btn btn-secondary btn-sm">Doctor Portal</a>
+      </div>
+    </div>
+    <div class="sos-banner">
+      <img src="../../../assets/icons/emergency-icon.svg" alt="Emergency Icon" width="56" height="56">
+      <div>
+        <h1 style="margin:0;color:#991b1b;font-size:1.4rem;">Emergency Helpline (Demo Simulation)</h1>
+        <p style="margin:0.25rem 0 0;color:#7f1d1d;">In a real medical emergency, call your local emergency number immediately. This form only logs a simulated request in browser localStorage.</p>
+      </div>
+    </div>
+    <div class="grid-2">
+      <div class="card">
+        <h2 class="card-title">Log Simulated Emergency Alert</h2>
+        <form id="sos-form">
+          <div class="form-group">
+            <label class="form-label" for="sos-type">Emergency Type</label>
+            <select id="sos-type" class="form-control"><option>Ambulance Request</option><option>Cardiac / Chest Pain</option><option>Accident / Trauma</option><option>Other Urgent</option></select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="sos-location">Location / Ward</label>
+            <input id="sos-location" class="form-control" required placeholder="e.g. Gate 2 / Home address">
+          </div>
+          <button type="submit" class="btn btn-danger" style="width:100%;">Trigger Demo Alert</button>
+        </form>
+      </div>
+      <div class="card">
+        <h2 class="card-title">Simulated Alert Log</h2>
+        <div class="table-wrap">
+          <table class="table">
+            <thead><tr><th>ID</th><th>Type</th><th>Location</th><th>Status</th><th>Time</th></tr></thead>
+            <tbody id="sos-log"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="../../../js/store.js"></script>
+  <script src="emergency.js"></script>
+</body>
+</html>

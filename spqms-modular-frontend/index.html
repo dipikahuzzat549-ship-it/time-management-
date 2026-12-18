@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SPQMS — Smart Patient Queue Management System</title>
+  <link rel="stylesheet" href="css/global.css">
+  <style>
+    .hero { max-width: 1100px; margin: 0 auto; padding: 2rem 1.25rem; }
+    .hero-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.5rem; flex-wrap: wrap; gap: 1rem; }
+    .brand { display: flex; align-items: center; gap: 0.75rem; font-weight: 800; font-size: 1.25rem; color: var(--text); }
+    .brand img { width: 42px; height: 42px; }
+    .banner { border-radius: 18px; overflow: hidden; box-shadow: var(--shadow-md); margin-bottom: 2rem; }
+    .banner img { width: 100%; height: auto; }
+    .portal-card { display: flex; flex-direction: column; justify-content: space-between; gap: 1rem; }
+    .portal-card p { margin: 0; color: var(--text-muted); font-size: 0.92rem; }
+    .quick-links { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }
+    footer { text-align: center; padding: 2rem 1rem; color: var(--text-muted); font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <header class="hero-header">
+      <div class="brand">
+        <img src="assets/icons/spqms-logo.svg" alt="SPQMS Logo">
+        <span>SPQMS Portal Launcher</span>
+      </div>
+      <div class="flex">
+        <a href="pages/shared/auth/auth.html" class="btn btn-secondary">Sign In / Register</a>
+        <a href="pages/shared/emergency/emergency.html" class="btn btn-danger">Emergency</a>
+      </div>
+    </header>
+
+    <div class="demo-banner">Frontend Demo: Reconstructed modular SPQMS interface powered by plain HTML, CSS, JavaScript, and <strong>localStorage</strong>.</div>
+
+    <div class="banner">
+      <img src="assets/images/hospital-banner.svg" alt="Smart Patient Queue Management System Banner">
+    </div>
+
+    <div class="grid-3">
+      <section class="card portal-card">
+        <div>
+          <span class="badge badge-primary">8 Features</span>
+          <h2 class="card-title mt-1">Patient Module</h2>
+          <p>Book appointments, track your live token with QR code, complete demo payments, view visit history, prescriptions, health guides, and submit feedback.</p>
+          <div class="quick-links">
+            <a class="badge badge-neutral" href="pages/patient/booking/booking.html">Booking</a>
+            <a class="badge badge-neutral" href="pages/patient/token/token.html">Live Token</a>
+            <a class="badge badge-neutral" href="pages/patient/prescriptions/prescriptions.html">Prescriptions</a>
+          </div>
+        </div>
+        <a href="pages/patient/dashboard/dashboard.html" class="btn btn-primary">Open Patient Portal</a>
+      </section>
+
+      <section class="card portal-card">
+        <div>
+          <span class="badge badge-info">5 Features</span>
+          <h2 class="card-title mt-1">Doctor Module</h2>
+          <p>Monitor daily consultations, call or complete tokens in the live queue, issue digital prescriptions, manage ward bed availability, and update profile status.</p>
+          <div class="quick-links">
+            <a class="badge badge-neutral" href="pages/doctor/queue/queue.html">Queue</a>
+            <a class="badge badge-neutral" href="pages/doctor/beds/beds.html">Beds</a>
+            <a class="badge badge-neutral" href="pages/doctor/profile/profile.html">Profile</a>
+          </div>
+        </div>
+        <a href="pages/doctor/dashboard/dashboard.html" class="btn btn-accent">Open Doctor Portal</a>
+      </section>
+
+      <section class="card portal-card">
+        <div>
+          <span class="badge badge-danger">Shared Services</span>
+          <h2 class="card-title mt-1">Emergency &amp; Auth</h2>
+          <p>Access the one-tap emergency helpline and ambulance dispatch simulator, or switch between demo Patient and Doctor accounts.</p>
+          <div class="quick-links">
+            <a class="badge badge-neutral" href="pages/shared/emergency/emergency.html">Emergency</a>
+            <a class="badge badge-neutral" href="pages/shared/auth/auth.html">Auth</a>
+          </div>
+        </div>
+        <a href="pages/shared/emergency/emergency.html" class="btn btn-danger">Emergency Helpline</a>
+      </section>
+    </div>
+
+    <footer>SPQMS Modular Frontend &middot; Local Demo Architecture &middot; No Backend Required</footer>
+  </div>
+</body>
+</html>

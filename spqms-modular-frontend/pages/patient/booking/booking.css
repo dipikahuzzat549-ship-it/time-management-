@@ -1,0 +1,1 @@
+.doc-card { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 0.9rem; border: 1px solid var(--border); border-radius: var(--radius-sm); }

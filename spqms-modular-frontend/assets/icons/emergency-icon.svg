@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Emergency Alert Icon">
+  <circle cx="32" cy="32" r="30" fill="#fee2e2" stroke="#dc2626" stroke-width="3"/>
+  <path d="M32 14L14 48h36L32 14z" fill="#dc2626"/>
+  <rect x="29.5" y="25" width="5" height="12" rx="2.5" fill="#ffffff"/>
+  <circle cx="32" cy="42" r="2.8" fill="#ffffff"/>
+</svg>

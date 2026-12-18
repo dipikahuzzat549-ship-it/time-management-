@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doctor Dashboard | SPQMS</title>
+  <link rel="stylesheet" href="../../../css/global.css">
+  <link rel="stylesheet" href="../../../css/layout.css">
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <div class="app-shell">
+    
+<aside class="sidebar" aria-label="Doctor Navigation">
+  <a href="../../../index.html" class="sidebar-brand">
+    <img src="../../../assets/icons/spqms-logo.svg" alt="SPQMS Logo">
+    <span>SPQMS Doctor</span>
+  </a>
+  <div class="sidebar-section">Doctor Portal</div>
+  <nav class="sidebar-nav">
+    <a class="sidebar-link active" href="../dashboard/dashboard.html">Dashboard</a>
+    <a class="sidebar-link" href="../queue/queue.html">Queue Management</a>
+    <a class="sidebar-link" href="../prescriptions/prescriptions.html">Write Prescription</a>
+    <a class="sidebar-link" href="../beds/beds.html">Ward & Bed Status</a>
+    <a class="sidebar-link" href="../profile/profile.html">Doctor Profile</a>
+  </nav>
+  <div class="sidebar-section">Quick Access</div>
+  <nav class="sidebar-nav">
+    <a class="sidebar-link" href="../../shared/emergency/emergency.html">Emergency Console</a>
+    <a class="sidebar-link" href="../../patient/dashboard/dashboard.html">Switch to Patient</a>
+    <a class="sidebar-link" href="../../shared/auth/auth.html">Sign In / Account</a>
+  </nav>
+  <div class="sidebar-footer">
+    <a class="btn btn-secondary btn-sm" href="../../../index.html">Back to Launcher</a>
+  </div>
+</aside>
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="menu-toggle" type="button" aria-label="Toggle Menu">&#9776;</button>
+          <h1 class="topbar-title">Doctor Dashboard</h1>
+        </div>
+        <div class="flex">
+          <a href="../../shared/emergency/emergency.html" class="btn btn-danger btn-sm">Emergency</a>
+        </div>
+      </header>
+      <main class="content">
+        <div class="demo-banner">Demo Mode: All data is stored locally in your browser using <strong>localStorage</strong> and is not connected to a real hospital backend.</div>
+        
+<div class="grid-4 mb-2">
+  <div class="card stat-card"><div class="stat-label">Waiting Patients</div><div class="stat-value" id="d-waiting">0</div></div>
+  <div class="card stat-card"><div class="stat-label">Completed Today</div><div class="stat-value" id="d-completed">0</div></div>
+  <div class="card stat-card"><div class="stat-label">Available Beds</div><div class="stat-value" id="d-beds">0</div></div>
+  <div class="card stat-card"><div class="stat-label">Prescriptions Issued</div><div class="stat-value" id="d-rx">0</div></div>
+</div>
+<div class="card">
+  <h2 class="card-title">Doctor Quick Actions</h2>
+  <div class="doc-actions">
+    <a href="../queue/queue.html" class="btn btn-primary">Manage Live Queue</a>
+    <a href="../prescriptions/prescriptions.html" class="btn btn-secondary">Write Prescription</a>
+    <a href="../beds/beds.html" class="btn btn-secondary">Check Bed Status</a>
+    <a href="../profile/profile.html" class="btn btn-secondary">Update Availability</a>
+  </div>
+</div>
+
+      </main>
+    </div>
+  </div>
+  <script src="../../../js/store.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>

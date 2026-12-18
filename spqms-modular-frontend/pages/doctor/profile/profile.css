@@ -1,0 +1,1 @@
+.profile-head { display:flex; align-items:center; gap:1rem; margin-bottom:1.25rem; } .avatar { width:56px; height:56px; border-radius:50%; background:var(--primary); color:#fff; display:flex; align-items:center; justify-content:center; font-weight:800; font-size:1.25rem; }
